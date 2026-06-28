@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "508627726143",
+    "project_id": "compost-accelerator",
+    "storage_bucket": "compost-accelerator.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508627726143:android:d60dbf60600bc9371f6d8a",
+        "android_client_info": {
+          "package_name": "com.example.compost_accelerator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASLtCQVqNwYS9frlsVEgDtOTIPRYQzHbk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
